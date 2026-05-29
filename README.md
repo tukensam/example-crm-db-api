@@ -11,4 +11,9 @@ brew services start postgresql
 ```
 createdb crmdb
 ```
-3. From the project directory, run `dotnet ef database update` to update the DB schemata and then `dotnet start` to start the API.
+3. Run the following .NET commands in sequence to build the project, update the DB schemata, and start the API:
+```
+dotnet build
+dotnet ef database update
+dotnet run
+```
